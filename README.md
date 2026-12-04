@@ -1,4 +1,4 @@
- <p align="center"><img src="assets/hero.svg" width="100%" alt="Amruth S Sharma — AI/ML Engineer" /></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Amruth S Sharma — AI/ML Engineer" /></p>
 
 <p align="center">
   <a href="https://amruthssharmaportfolio.netlify.app/">Portfolio</a> ·
@@ -161,6 +161,57 @@ Selected project outcomes with links to the repositories:
 - **EV Charging Analytics:** forecast and clustering work across 457 stations; 4 station personas.
 - **Spoken Keyword Spotting:** 75% smaller model, 40% lower latency, 0.98 F1-score.
 - **Multimodal Surveillance:** 20+ sample, 90%+ precision gate; 2-of-3 confirmation and 2-minute deduplication.
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=640&lines=Building+RAG+and+multi-agent+systems;Forecasting+with+Prophet%2C+XGBoost+and+LSTM;Computer+vision+and+edge+audio+on+device;Shipping+FastAPI+%2B+React+products" alt="Typing animation of focus areas" />
+</p>
+
+### Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amruthssss/amruthssss/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amruthssss/amruthssss/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/amruthssss/amruthssss/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amruthssss&theme=github-compact&hide_border=true&area=true&custom_title=Contributions%20over%20time" alt="Contribution graph" />
+</p>
+
+### Contributions since November 2025
+
+<!--START_SECTION:contrib-->
+<!--END_SECTION:contrib-->
+
+[Full contribution history ↗](https://github.com/amruthssss?tab=overview&from=2025-11-01&to=2026-12-31)
+
+### Coding time
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+### Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amruthssss&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amruthssss&layout=donut-vertical&langs_count=6&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=amruthssss&theme=github-dark-blue&hide_border=true&border_radius=6" alt="Contribution streak" />
+</p>
+
+### Detailed metrics
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub metrics: pull requests, reviews, active hours and languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=amruthssss&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
+</p>
 
 ---
 
