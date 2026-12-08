@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://amruthssharmaportfolio.netlify.app/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/amruthssss">LinkedIn</a> ·
+  <a href="https://linkedin.com/in/amruths604">LinkedIn</a> ·
   <a href="mailto:amruths604@gmail.com">Email</a> ·
   <a href="https://github.com/amruthssss">GitHub</a>
 </p>
@@ -10,6 +10,13 @@
 <p><img src="assets/focus.svg" width="100%" height="42" alt="Generative AI · RAG · Multi-agent systems · Forecasting · Computer vision" /></p>
 
 Computer Science graduate based in Bengaluru, building practical AI/ML systems across Generative AI, forecasting, computer vision, and edge audio.
+
+- 🔭 **I’m currently working on** **Oscar for FreeCAD** and **Oscar for SolidCraft** (AI-powered CAD copilots and ACP-integrated agents for parametric 3D reconstruction) as an AI Engineer Intern at [OriginShape](https://www.linkedin.com/company/originshape/), alongside full-stack AI platforms like [Orbit AI](https://github.com/amruthssss/Orbit_AI) and [StockWise](https://github.com/amruthssss/Stock_AI).
+- 👯 **I’m looking to collaborate on** Generative AI applications, multi-agent systems (LangGraph/LangChain), grounded RAG pipelines, computer vision, and time-series forecasting.
+- 🤝 **I’m looking for help with** scaling production multi-agent workflows, deterministic-plus-LLM reasoning architectures, and 3D CAD geometric validation.
+- 🌱 **I’m currently learning** mesh-to-parametric 3D CAD reconstruction, agentic tool calling, and local LLM orchestration (Ollama/Qwen).
+- 💬 **Ask me about** Python, FastAPI, LangGraph, RAG (ChromaDB, embeddings, reranking), PyTorch/YOLO computer vision, and forecasting (Prophet, XGBoost, LSTM).
+- ⚡ **Fun fact** I built a quantized edge keyword-spotting model that cut model size by 75% and latency by 40% (0.98 F1-score), and delivered a 100% crash-free launch on Google Play's internal track for my AI study app, *Akshara-Deepa*!
 
 ---
 
@@ -109,13 +116,11 @@ Demand forecasting and station segmentation for EV charging analytics.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Tech Stack:
 
-**🐍 Programming:** Python · SQL · C<br/>
-**🤖 AI/ML:** Machine Learning · Deep Learning · NLP · Computer Vision · Transformers · Scikit-learn · XGBoost · Prophet · OpenCV<br/>
-**✨ Generative AI:** LLMs · RAG · LangChain · AI Agents · Multi-Agent Systems · Embeddings · Vector Search · Reranking<br/>
-**🧩 Backend & Data:** FastAPI · Flask · PostgreSQL · MySQL · MongoDB · SQLite · Redis · ChromaDB<br/>
-**☁️ Tools & Cloud:** Git · GitHub · CI/CD · REST APIs · GCP · Firebase · n8n · Vercel
+![Python](https://img.shields.io/badge/python-000000?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-000000?style=for-the-badge&logo=c&logoColor=00599C) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-000000?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-000000?style=for-the-badge&logo=google-cloud&logoColor=4285F4) ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=46E3B7) ![Vercel](https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-000000?style=for-the-badge&logo=firebase&logoColor=FFCA28) ![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=Cloudflare&logoColor=F38020) ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=009688) ![Flask](https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-000000?style=for-the-badge&logo=opencv&logoColor=5C3EE8) ![NPM](https://img.shields.io/badge/NPM-000000?style=for-the-badge&logo=npm&logoColor=CB3837) ![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF4B4B) ![Apache](https://img.shields.io/badge/apache-000000?style=for-the-badge&logo=apache&logoColor=D22128) ![MySQL](https://img.shields.io/badge/mysql-000000?style=for-the-badge&logo=mysql&logoColor=4479A1) ![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248) ![SQLite](https://img.shields.io/badge/sqlite-000000?style=for-the-badge&logo=sqlite&logoColor=003B57) ![Redis](https://img.shields.io/badge/redis-000000?style=for-the-badge&logo=redis&logoColor=DC382D) ![Postgres](https://img.shields.io/badge/postgres-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![Matplotlib](https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=Matplotlib&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-000000?style=for-the-badge&logo=numpy&logoColor=013243) ![Pandas](https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikit-learn&logoColor=F7931E) ![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=PyTorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=TensorFlow&logoColor=FF6F00) ![Keras](https://img.shields.io/badge/Keras-000000?style=for-the-badge&logo=Keras&logoColor=D00000) ![Git](https://img.shields.io/badge/git-000000?style=for-the-badge&logo=git&logoColor=F05033) ![GitHub](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-000000?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED) ![Epic Games](https://img.shields.io/badge/epicgames-000000?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-000000?style=for-the-badge&logo=nVIDIA&logoColor=76B900)
+
+**✨ Generative AI & Orchestration:** LLMs · RAG · LangChain · LangGraph · AutoGen · AI Agents · Multi-Agent Systems · Embeddings · Vector Search · Reranking · ChromaDB · ACP
 
 ---
 
@@ -125,9 +130,9 @@ Demand forecasting and station segmentation for EV charging analytics.
 
 **November 2026 – Present**
 
-- Working as an AI Engineer Intern, contributing to AI engineering initiatives.
-- Developing practical technical skills through hands-on engineering work.
-- Exploring and building solutions using modern AI technologies.
+- Developing **Oscar for FreeCAD**, an AI-powered CAD copilot that generates editable parametric 3D models from natural-language prompts.
+- Developing **Oscar for SolidCraft**, an AI agent integrated through ACP to automate CAD modelling and engineering workflows.
+- Improving AI-driven CAD automation, mesh-to-parametric reconstruction, feature recognition, geometric accuracy, and model validation.
 
 **Company:** [OriginShape on LinkedIn](https://www.linkedin.com/company/originshape/)
 
@@ -154,19 +159,24 @@ Demand forecasting and station segmentation for EV charging analytics.
 
 ---
 
-## 📊 GitHub Activity · Work Highlights
+## 📊 GitHub Stats:
 
-Selected project outcomes with links to the repositories:
+![](https://github-readme-stats.shion.dev/api?username=amruthssss&theme=dark&bg_color=000000&border_color=1f1f1f&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=amruthssss&theme=dark&background=000000&border=1f1f1f&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=amruthssss&theme=dark&bg_color=000000&border_color=1f1f1f&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-- **EV Charging Analytics:** forecast and clustering work across 457 stations; 4 station personas.
-- **Spoken Keyword Spotting:** 75% smaller model, 40% lower latency, 0.98 F1-score.
-- **Multimodal Surveillance:** 20+ sample, 90%+ precision gate; 2-of-3 confirmation and 2-minute deduplication.
+
+### 🔝 Top Contributed Repo
+
+![](https://github-contributor-stats.vercel.app/api?username=amruthssss&limit=5&theme=dark&bg_color=000000&border_color=1f1f1f&combine_all_yearly_contributions=true)
+
+---
+
+## 📈 Activity & Contributions
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=640&lines=Building+RAG+and+multi-agent+systems;Forecasting+with+Prophet%2C+XGBoost+and+LSTM;Computer+vision+and+edge+audio+on+device;Shipping+FastAPI+%2B+React+products" alt="Typing animation of focus areas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=640&lines=Building+RAG+and+multi-agent+systems;Forecasting+with+Prophet%2C+XGBoost+and+LSTM;Computer+vision+and+edge+audio+on+device;Shipping+FastAPI+%2B+React+products" alt="Typing animation of focus areas" />
 </p>
-
-### Contributions
 
 <p align="center">
   <picture>
@@ -177,7 +187,7 @@ Selected project outcomes with links to the repositories:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amruthssss&theme=github-compact&hide_border=true&area=true&custom_title=Contributions%20over%20time" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amruthssss&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=false&custom_title=Contributions%20over%20time" alt="Contribution graph" />
 </p>
 
 ### Contributions since November 2025
@@ -204,42 +214,3 @@ Sep 2026  █████ 19
 Oct 2026  ██████████ 35
 Nov 2026  ████████████████████████ 84
 Dec 2026  ████████████████ 57
-```
-<!--END_SECTION:contrib-->
-
-[Full contribution history ↗](https://github.com/amruthssss?tab=overview&from=2025-11-01&to=2026-12-31)
-
-### Coding time
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-### Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amruthssss&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amruthssss&layout=donut-vertical&langs_count=6&theme=github_dark&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=amruthssss&theme=github-dark-blue&hide_border=true&border_radius=6" alt="Contribution streak" />
-</p>
-
-### Detailed metrics
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics: pull requests, reviews, active hours and languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amruthssss&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub trophies" />
-</p>
-
----
-
-## 🤝 Connect
-
-**Amruth S Sharma** · Bengaluru, India<br/>
-B.E. Computer Science and Engineering · Sai Vidya Institute of Technology · 2022–2026 · CGPA 8.2/10
-
-[Portfolio](https://amruthssharmaportfolio.netlify.app/) · [LinkedIn](https://linkedin.com/in/amruthssss) · [Email](mailto:amruths604@gmail.com) · [GitHub](https://github.com/amruthssss)
