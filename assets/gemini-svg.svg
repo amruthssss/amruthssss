@@ -1,0 +1,21 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="1196" height="256" rx="18" fill="#000000" stroke="#1F1F1F" stroke-width="2" />
+  <rect x="2" y="2" width="8" height="256" rx="4" fill="#00F0FF" />
+
+  <text x="1135" y="48" text-anchor="end" fill="#00F0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.5">
+    BUILDING GROUNDED AI
+  </text>
+
+  <text x="48" y="106" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800">
+    Amruth S Sharma
+  </text>
+
+  <text x="48" y="152" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="500">
+    AI/ML Engineer · Generative AI · RAG · Multi-Agent Systems
+  </text>
+
+  <circle cx="55" cy="198" r="5.5" fill="#00F0FF" />
+  <text x="72" y="204" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="18">
+    Forecasting · Computer Vision · Bengaluru, India
+  </text>
+</svg>
